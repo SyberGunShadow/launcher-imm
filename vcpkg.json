@@ -3,6 +3,7 @@
     "bzip2",
     "cmark",
     { "name": "ecm", "host": true },
+    { "name": "libqrencode", "default-features": false },
     { "name": "pkgconf", "host": true },
     "tomlplusplus",
     "zlib"
