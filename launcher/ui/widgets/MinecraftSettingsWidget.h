@@ -37,7 +37,7 @@
 #pragma once
 
 #include <QWidget>
-#include "JavaSettingsWidget.h"
+#include "JavaProfileSettingsWidget.h"
 #include "minecraft/MinecraftInstance.h"
 
 namespace Ui {
@@ -63,6 +63,6 @@ class MinecraftSettingsWidget : public QWidget {
 
     MinecraftInstancePtr m_instance;
     Ui::MinecraftSettingsWidget* m_ui;
-    JavaSettingsWidget* m_javaSettings = nullptr;
+    JavaProfileSettingsWidget* m_javaSettings = nullptr;
     bool m_quickPlaySingleplayer = false;
 };
